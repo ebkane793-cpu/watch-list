@@ -1,0 +1,12 @@
+# Personal list exports stay local
+*.csv
+data.json
+.claude/
+.DS_Store
+watchlist.html
+sync-config.json
+refresh.log
+.refresh-backup/
+letterboxd-first-seen.json
+letterboxd.json
+.state-hashes.json
